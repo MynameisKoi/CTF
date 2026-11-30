@@ -463,7 +463,8 @@
     "agentbuilding",
     "handbookfortherecentlycompromised",
     "thewaitingroom",
-    "blockroom"
+    "blockroom",
+    "nginxcve2026123007"
   ],
   "rooms": [
     {
@@ -70213,6 +70214,54 @@
       ],
       "kind": "rooms",
       "published": "2026-11-06T12:00:00.000Z"
+    },
+    {
+      "_id": "nginxcve2026123007",
+      "code": "nginxcve2026123007",
+      "title": "nginx: CVE-2026-123007",
+      "description": "Unauthenticated HTTP/2 heap-corruption RCE in nginx 1.31.8 (CVE-2026-123007).",
+      "type": "walkthrough",
+      "subscriptionTier": "max",
+      "freeToUse": false,
+      "difficulty": "hard",
+      "difficultyLevel": 4,
+      "timeToComplete": 45,
+      "published": "2026-11-18T19:00:00.000Z",
+      "kind": "rooms",
+      "noUsers": 144,
+      "noVotes": 3,
+      "collaborator": [],
+      "contentDropPriority": 0,
+      "flags": {
+        "isAzureContent": false
+      },
+      "imageURL": "",
+      "povTags": [
+        "Red",
+        "Blue"
+      ],
+      "skillTags": [
+        "Exploitation",
+        "Detection engineering",
+        "Incident response"
+      ],
+      "technologyTags": [
+        "Linux",
+        "nginx",
+        "HTTP/2"
+      ],
+      "toolTags": [
+        "curl"
+      ],
+      "tags": [
+        "Red",
+        "Blue",
+        "nginx",
+        "HTTP/2",
+        "CVE-2026-123007",
+        "Detection engineering",
+        "Incident response"
+      ]
     }
   ]
 }

@@ -29,9 +29,9 @@ Repository of Capture The Flag (CTF) challenge artifacts, solver scripts, and te
 
 ## TryHackMe Rooms Directory (Interactive Difficulty Filter)
 
-- **Filter Criteria**: Strictly `kind: rooms` (1,403 total rooms)
-- **Completed (`khoiduong2913`)**: 451 / 1403 (32.1%)
-- **Local Write-Ups**: 38 rooms
+- **Filter Criteria**: Strictly `kind: rooms` (1,404 total rooms)
+- **Completed (`khoiduong2913`)**: 452 / 1404 (32.2%)
+- **Local Write-Ups**: 39 rooms
 - **Live Web App**: [https://mynameiskoi.github.io/CTF/](https://mynameiskoi.github.io/CTF/)
 
 Click below to expand rooms by difficulty:
@@ -1303,10 +1303,11 @@ Click below to expand rooms by difficulty:
 </details>
 
 <details>
-<summary><b>🔴 Hard Rooms (113 rooms)</b> — Click to expand / collapse</summary>
+<summary><b>🔴 Hard Rooms (114 rooms)</b> — Click to expand / collapse</summary>
 
 | Code | Type | Title | Difficulty | Did I Complete the Room? | Do I Have the Writeup? |
 | :--- | :--- | :--- | :--- | :---: | :---: |
+| [`nginxcve2026123007`](https://tryhackme.com/r/room/nginxcve2026123007) | walkthrough | nginx: CVE-2026-123007 | hard | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/nginxcve2026123007/README.md) |
 | [`attackingenterprisewifi`](https://tryhackme.com/r/room/attackingenterprisewifi) | walkthrough | Attacking Enterprise Wi-Fi | hard | No | No |
 | [`operationreroute`](https://tryhackme.com/r/room/operationreroute) | challenge | Operation Reroute | hard | No | No |
 | [`deadendpoint`](https://tryhackme.com/r/room/deadendpoint) | challenge | Dead Endpoint | hard | No | No |
