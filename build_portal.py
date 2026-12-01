@@ -1226,7 +1226,10 @@ def generate_readme(rooms):
     lines.append("| **Google Cloud Security** | [Operation Cymbal: Cold Room (Overview)](./Operation%20Cymbal/) | Threat Intelligence & Google SecOps (Chronicle SIEM) | [`Operation Cymbal/README.md`](./Operation%20Cymbal/README.md) |")
     lines.append("| **Google Cloud Security** | [Operation Cymbal — Deceptive Click](./Operation%20Cymbal/Deceptive%20Click/) | SocGholish / FAKEUPDATES, Kerberoasting & Exfiltration | [`Operation Cymbal/Deceptive Click/README.md`](./Operation%20Cymbal/Deceptive%20Click/README.md) |")
     lines.append("| **Google Cloud Security** | [Operation Cymbal — OAuth Heist](./Operation%20Cymbal/OAuth%20Heist/) | ShinyHunters / UNC6240, Okta MFA Bypass & DB Dump | [`Operation Cymbal/OAuth Heist/README.md`](./Operation%20Cymbal/OAuth%20Heist/README.md) |")
-    lines.append("| **Google Cloud Security** | [Operation Cymbal — Rogue Synthesis](./Operation%20Cymbal/Rogue%20Synthesis/) | PROMPTFLUX AI Threat, Gemini API, Token Theft & Persistence | [`Operation Cymbal/Rogue Synthesis/README.md`](./Operation%20Cymbal/Rogue%20Synthesis/README.md) |\n")
+    lines.append("| **Google Cloud Security** | [Operation Cymbal — Rogue Synthesis](./Operation%20Cymbal/Rogue%20Synthesis/) | PROMPTFLUX AI Threat, Gemini API, Token Theft & Persistence | [`Operation Cymbal/Rogue Synthesis/README.md`](./Operation%20Cymbal/Rogue%20Synthesis/README.md) |")
+    lines.append("| **LakeCTF** | [LakeCTF Write-Ups (Overview)](./LakeCTF/) | Reverse Engineering | [`LakeCTF/README.md`](./LakeCTF/README.md) |")
+    lines.append("| **LakeCTF** | [polygl0tVM](./LakeCTF/polygl0tVM/) | Reverse Engineering / Polyglot Java + JNI + CPython 3.13 Bytecode VM | [`LakeCTF/polygl0tVM/README.md`](./LakeCTF/polygl0tVM/README.md) |")
+    lines.append("| **LakeCTF** | [ebukodus](./LakeCTF/ebukodus/) | Reverse Engineering / MT19937-Encrypted Microcoded VM & 9x9x9 Sudoku Cube | [`LakeCTF/ebukodus/README.md`](./LakeCTF/ebukodus/README.md) |\n")
 
     lines.append("## TryHackMe Rooms Directory (Interactive Difficulty Filter)\n")
     lines.append(f"- **Filter Criteria**: Strictly `kind: rooms` ({total_count:,} total rooms)")
