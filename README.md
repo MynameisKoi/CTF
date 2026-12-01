@@ -29,6 +29,7 @@ Repository of Capture The Flag (CTF) challenge artifacts, solver scripts, and te
 | **LakeCTF** | [LakeCTF Write-Ups (Overview)](./LakeCTF/) | Reverse Engineering | [`LakeCTF/README.md`](./LakeCTF/README.md) |
 | **LakeCTF** | [polygl0tVM](./LakeCTF/polygl0tVM/) | Reverse Engineering / Polyglot Java + JNI + CPython 3.13 Bytecode VM | [`LakeCTF/polygl0tVM/README.md`](./LakeCTF/polygl0tVM/README.md) |
 | **LakeCTF** | [ebukodus](./LakeCTF/ebukodus/) | Reverse Engineering / MT19937-Encrypted Microcoded VM & 9x9x9 Sudoku Cube | [`LakeCTF/ebukodus/README.md`](./LakeCTF/ebukodus/README.md) |
+| **LakeCTF** | [The lost banana](./LakeCTF/the-lost-banana/) | Reverse Engineering / Self-Modifying Befunge-93 (`25x80`) | [`LakeCTF/the-lost-banana/README.md`](./LakeCTF/the-lost-banana/README.md) |
 
 ## TryHackMe Rooms Directory (Interactive Difficulty Filter)
 

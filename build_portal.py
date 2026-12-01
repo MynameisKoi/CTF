@@ -1229,7 +1229,8 @@ def generate_readme(rooms):
     lines.append("| **Google Cloud Security** | [Operation Cymbal — Rogue Synthesis](./Operation%20Cymbal/Rogue%20Synthesis/) | PROMPTFLUX AI Threat, Gemini API, Token Theft & Persistence | [`Operation Cymbal/Rogue Synthesis/README.md`](./Operation%20Cymbal/Rogue%20Synthesis/README.md) |")
     lines.append("| **LakeCTF** | [LakeCTF Write-Ups (Overview)](./LakeCTF/) | Reverse Engineering | [`LakeCTF/README.md`](./LakeCTF/README.md) |")
     lines.append("| **LakeCTF** | [polygl0tVM](./LakeCTF/polygl0tVM/) | Reverse Engineering / Polyglot Java + JNI + CPython 3.13 Bytecode VM | [`LakeCTF/polygl0tVM/README.md`](./LakeCTF/polygl0tVM/README.md) |")
-    lines.append("| **LakeCTF** | [ebukodus](./LakeCTF/ebukodus/) | Reverse Engineering / MT19937-Encrypted Microcoded VM & 9x9x9 Sudoku Cube | [`LakeCTF/ebukodus/README.md`](./LakeCTF/ebukodus/README.md) |\n")
+    lines.append("| **LakeCTF** | [ebukodus](./LakeCTF/ebukodus/) | Reverse Engineering / MT19937-Encrypted Microcoded VM & 9x9x9 Sudoku Cube | [`LakeCTF/ebukodus/README.md`](./LakeCTF/ebukodus/README.md) |")
+    lines.append("| **LakeCTF** | [The lost banana](./LakeCTF/the-lost-banana/) | Reverse Engineering / Self-Modifying Befunge-93 (`25x80`) | [`LakeCTF/the-lost-banana/README.md`](./LakeCTF/the-lost-banana/README.md) |\n")
 
     lines.append("## TryHackMe Rooms Directory (Interactive Difficulty Filter)\n")
     lines.append(f"- **Filter Criteria**: Strictly `kind: rooms` ({total_count:,} total rooms)")
