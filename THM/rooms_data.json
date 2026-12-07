@@ -464,7 +464,8 @@
     "handbookfortherecentlycompromised",
     "thewaitingroom",
     "blockroom",
-    "nginxcve2026123007"
+    "nginxcve2026123007",
+    "osint-aoc2026-ux3m6ejgdy"
   ],
   "rooms": [
     {
@@ -70261,6 +70262,48 @@
         "CVE-2026-123007",
         "Detection engineering",
         "Incident response"
+      ]
+    },
+    {
+      "_id": "osint-aoc2026-ux3m6ejgdy",
+      "code": "osint-aoc2026-ux3m6ejgdy",
+      "title": "Open House",
+      "description": "Investigate how attackers used OSINT, robots.txt, PDF metadata, and username reuse to craft targeted phishing emails against Wareville.",
+      "type": "walkthrough",
+      "subscriptionTier": "free",
+      "freeToUse": true,
+      "difficulty": "easy",
+      "difficultyLevel": 1,
+      "timeToComplete": 20,
+      "published": "2026-12-01T16:00:00.000Z",
+      "kind": "rooms",
+      "noUsers": 0,
+      "noVotes": 0,
+      "collaborator": [],
+      "contentDropPriority": 0,
+      "flags": {
+        "isAzureContent": false
+      },
+      "imageURL": "",
+      "povTags": [
+        "Blue",
+        "Red"
+      ],
+      "skillTags": [
+        "OSINT",
+        "Reconnaissance"
+      ],
+      "technologyTags": [
+        "Web"
+      ],
+      "toolTags": [
+        "exiftool"
+      ],
+      "tags": [
+        "OSINT",
+        "AoC2026",
+        "exiftool",
+        "Web"
       ]
     }
   ]

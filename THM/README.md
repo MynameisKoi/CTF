@@ -3,9 +3,9 @@
 ## Summary
 
 - **TryHackMe Username**: `khoiduong2913` (`644ac05fbd4b3a0055223e91`)
-- **Total Rooms in Catalog**: `1667`
-- **Completed Rooms**: `464`
-- **Rooms with Local Write-Up**: `39`
+- **Total Rooms in Catalog**: `1668`
+- **Completed Rooms**: `465`
+- **Rooms with Local Write-Up**: `40`
 - **Full Dataset (All 26 Room Parameters + 2 Status Columns)**: [`thm_rooms_khoiduong2913.csv`](./thm_rooms_khoiduong2913.csv)
 
 ## Columns Included in `thm_rooms_khoiduong2913.csv`
@@ -78,6 +78,7 @@
 | [`mayhemroom`](./mayhemroom/) | Mayhem | challenge | medium | True | Yes | [Yes](./mayhemroom/README.md) |
 | [`mrphisher`](./mrphisher/) | Mr. Phisher | challenge | easy | False | Yes | [Yes](./mrphisher/README.md) |
 | [`nginxcve2026123007`](./nginxcve2026123007/) | nginx: CVE-2026-123007 | walkthrough | hard | False | Yes | [Yes](./nginxcve2026123007/README.md) |
+| [`osint-aoc2026-ux3m6ejgdy`](./osint-aoc2026-ux3m6ejgdy/) | Open House | walkthrough | easy | True | Yes | [Yes](./osint-aoc2026-ux3m6ejgdy/README.md) |
 | [`picklerick`](./picklerick/) | Pickle Rick | challenge | easy | True | Yes | [Yes](./picklerick/README.md) |
 | [`revilcorp`](./revilcorp/) | REvil Corp | challenge | medium | True | Yes | [Yes](./revilcorp/README.md) |
 | [`scripting`](./scripting/) | Scripting | challenge | medium | False | Yes | [Yes](./scripting/README.md) |
