@@ -466,7 +466,8 @@
     "blockroom",
     "nginxcve2026123007",
     "osint-aoc2026-ux3m6ejgdy",
-    "sq1-the-unwinnable-game-se4d"
+    "sq1-the-unwinnable-game-se4d",
+    "rubberstamp"
   ],
   "rooms": [
     {
@@ -70351,6 +70352,39 @@
         "Privilege Escalation",
         "AoC2026",
         "SideQuest"
+      ]
+    },
+    {
+      "_id": "rubberstamp",
+      "code": "rubberstamp",
+      "title": "Rubber Stamp",
+      "description": "MachineKey leak -> ViewState deserialization RCE -> ADCS ESC1 -> Domain Admin",
+      "type": "challenge",
+      "subscriptionTier": "free",
+      "freeToUse": true,
+      "difficulty": "hard",
+      "difficultyLevel": 4,
+      "timeToComplete": 45,
+      "published": "2026-12-12T22:09:06.000Z",
+      "kind": "rooms",
+      "noUsers": 0,
+      "noVotes": 0,
+      "collaborator": [],
+      "contentDropPriority": 0,
+      "flags": {
+        "isAzureContent": false
+      },
+      "imageURL": "",
+      "povTags": [],
+      "skillTags": [],
+      "technologyTags": [],
+      "toolTags": [],
+      "tags": [
+        "CTF",
+        "ADCS",
+        "ASP.NET",
+        "ViewState",
+        "ESC1"
       ]
     }
   ]

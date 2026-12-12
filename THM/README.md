@@ -3,9 +3,9 @@
 ## Summary
 
 - **TryHackMe Username**: `khoiduong2913` (`644ac05fbd4b3a0055223e91`)
-- **Total Rooms in Catalog**: `1669`
-- **Completed Rooms**: `466`
-- **Rooms with Local Write-Up**: `41`
+- **Total Rooms in Catalog**: `1670`
+- **Completed Rooms**: `467`
+- **Rooms with Local Write-Up**: `42`
 - **Full Dataset (All 26 Room Parameters + 2 Status Columns)**: [`thm_rooms_khoiduong2913.csv`](./thm_rooms_khoiduong2913.csv)
 
 ## Columns Included in `thm_rooms_khoiduong2913.csv`
@@ -81,6 +81,7 @@
 | [`osint-aoc2026-ux3m6ejgdy`](./osint-aoc2026-ux3m6ejgdy/) | Open House | walkthrough | easy | True | Yes | [Yes](./osint-aoc2026-ux3m6ejgdy/README.md) |
 | [`picklerick`](./picklerick/) | Pickle Rick | challenge | easy | True | Yes | [Yes](./picklerick/README.md) |
 | [`revilcorp`](./revilcorp/) | REvil Corp | challenge | medium | True | Yes | [Yes](./revilcorp/README.md) |
+| [`rubberstamp`](./rubberstamp/) | Rubber Stamp | challenge | hard | True | Yes | [Yes](./rubberstamp/README.md) |
 | [`scripting`](./scripting/) | Scripting | challenge | medium | False | Yes | [Yes](./scripting/README.md) |
 | [`sq1-the-unwinnable-game-se4d`](./sq1-the-unwinnable-game-se4d/) | SQ1: The Unwinnable Game | challenge | easy | True | Yes | [Yes](./sq1-the-unwinnable-game-se4d/README.md) |
 | [`thewaitingroom`](./thewaitingroom/) | The Waiting Room | challenge | medium | True | Yes | [Yes](./thewaitingroom/README.md) |
