@@ -465,7 +465,8 @@
     "thewaitingroom",
     "blockroom",
     "nginxcve2026123007",
-    "osint-aoc2026-ux3m6ejgdy"
+    "osint-aoc2026-ux3m6ejgdy",
+    "sq1-the-unwinnable-game-se4d"
   ],
   "rooms": [
     {
@@ -70304,6 +70305,52 @@
         "AoC2026",
         "exiftool",
         "Web"
+      ]
+    },
+    {
+      "_id": "sq1-the-unwinnable-game-se4d",
+      "code": "sq1-the-unwinnable-game-se4d",
+      "title": "SQ1: The Unwinnable Game",
+      "description": "Take back Cypher Creek's files, exploit the portal behind The Unwinnable Game, and uncover who runs the relay.",
+      "type": "challenge",
+      "subscriptionTier": "free",
+      "freeToUse": true,
+      "difficulty": "easy",
+      "difficultyLevel": 2,
+      "timeToComplete": 45,
+      "published": "2026-12-07T16:00:00.000Z",
+      "kind": "rooms",
+      "noUsers": 0,
+      "noVotes": 0,
+      "collaborator": [],
+      "contentDropPriority": 0,
+      "flags": {
+        "isAzureContent": false
+      },
+      "imageURL": "",
+      "povTags": [
+        "Red"
+      ],
+      "skillTags": [
+        "Web application security",
+        "Privilege escalation",
+        "Linux"
+      ],
+      "technologyTags": [
+        "Linux",
+        "Python",
+        "Flask"
+      ],
+      "toolTags": [
+        "nmap",
+        "curl"
+      ],
+      "tags": [
+        "Boot2Root",
+        "Web",
+        "Privilege Escalation",
+        "AoC2026",
+        "SideQuest"
       ]
     }
   ]

@@ -33,18 +33,19 @@ Repository of Capture The Flag (CTF) challenge artifacts, solver scripts, and te
 
 ## TryHackMe Rooms Directory (Interactive Difficulty Filter)
 
-- **Filter Criteria**: Strictly `kind: rooms` (1,405 total rooms)
-- **Completed (`khoiduong2913`)**: 453 / 1405 (32.2%)
-- **Local Write-Ups**: 40 rooms
+- **Filter Criteria**: Strictly `kind: rooms` (1,406 total rooms)
+- **Completed (`khoiduong2913`)**: 454 / 1406 (32.3%)
+- **Local Write-Ups**: 41 rooms
 - **Live Web App**: [https://mynameiskoi.github.io/CTF/](https://mynameiskoi.github.io/CTF/)
 
 Click below to expand rooms by difficulty:
 
 <details>
-<summary><b>🟢 Easy Rooms (632 rooms)</b> — Click to expand / collapse</summary>
+<summary><b>🟢 Easy Rooms (633 rooms)</b> — Click to expand / collapse</summary>
 
 | Code | Type | Title | Difficulty | Did I Complete the Room? | Do I Have the Writeup? |
 | :--- | :--- | :--- | :--- | :---: | :---: |
+| [`sq1-the-unwinnable-game-se4d`](https://tryhackme.com/r/room/sq1-the-unwinnable-game-se4d) | challenge | SQ1: The Unwinnable Game | easy | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/sq1-the-unwinnable-game-se4d/README.md) |
 | [`osint-aoc2026-ux3m6ejgdy`](https://tryhackme.com/r/room/osint-aoc2026-ux3m6ejgdy) | walkthrough | Open House | easy | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/osint-aoc2026-ux3m6ejgdy/README.md) |
 | [`caidobasics`](https://tryhackme.com/r/room/caidobasics) | walkthrough | Caido: The Basics | easy | No | No |
 | [`laraveltokenguardcve2026114509`](https://tryhackme.com/r/room/laraveltokenguardcve2026114509) | walkthrough | Laravel TokenGuard: CVE-2026-114509 | easy | No | No |

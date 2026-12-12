@@ -3,9 +3,9 @@
 ## Summary
 
 - **TryHackMe Username**: `khoiduong2913` (`644ac05fbd4b3a0055223e91`)
-- **Total Rooms in Catalog**: `1668`
-- **Completed Rooms**: `465`
-- **Rooms with Local Write-Up**: `40`
+- **Total Rooms in Catalog**: `1669`
+- **Completed Rooms**: `466`
+- **Rooms with Local Write-Up**: `41`
 - **Full Dataset (All 26 Room Parameters + 2 Status Columns)**: [`thm_rooms_khoiduong2913.csv`](./thm_rooms_khoiduong2913.csv)
 
 ## Columns Included in `thm_rooms_khoiduong2913.csv`
@@ -82,6 +82,7 @@
 | [`picklerick`](./picklerick/) | Pickle Rick | challenge | easy | True | Yes | [Yes](./picklerick/README.md) |
 | [`revilcorp`](./revilcorp/) | REvil Corp | challenge | medium | True | Yes | [Yes](./revilcorp/README.md) |
 | [`scripting`](./scripting/) | Scripting | challenge | medium | False | Yes | [Yes](./scripting/README.md) |
+| [`sq1-the-unwinnable-game-se4d`](./sq1-the-unwinnable-game-se4d/) | SQ1: The Unwinnable Game | challenge | easy | True | Yes | [Yes](./sq1-the-unwinnable-game-se4d/README.md) |
 | [`thewaitingroom`](./thewaitingroom/) | The Waiting Room | challenge | medium | True | Yes | [Yes](./thewaitingroom/README.md) |
 | [`vectara`](./vectara/) | Vectara | challenge | easy | True | Yes | [Yes](./vectara/README.md) |
 | [`warzoneone`](./warzoneone/) | Warzone 1 | challenge | medium | False | Yes | [Yes](./warzoneone/README.md) |
