@@ -4,8 +4,8 @@
 
 - **TryHackMe Username**: `khoiduong2913` (`644ac05fbd4b3a0055223e91`)
 - **Total Rooms in Catalog**: `1670`
-- **Completed Rooms**: `469`
-- **Rooms with Local Write-Up**: `44`
+- **Completed Rooms**: `470`
+- **Rooms with Local Write-Up**: `45`
 - **Full Dataset (All 26 Room Parameters + 2 Status Columns)**: [`thm_rooms_khoiduong2913.csv`](./thm_rooms_khoiduong2913.csv)
 
 ## Columns Included in `thm_rooms_khoiduong2913.csv`
@@ -58,6 +58,7 @@
 | [`classicpasswd`](./classicpasswd/) | Classic Passwd | challenge | medium | True | Yes | [Yes](./classicpasswd/README.md) |
 | [`compiled`](./compiled/) | Compiled | challenge | easy | True | Yes | [Yes](./compiled/README.md) |
 | [`containment`](./containment/) | ContAInment | challenge | medium | True | Yes | [Yes](./containment/README.md) |
+| [`deadend`](./deadend/) | Dead End? | challenge | hard | False | Yes | [Yes](./deadend/README.md) |
 | [`directorydfirroom`](./directorydfirroom/) | Directory | challenge | hard | True | Yes | [Yes](./directorydfirroom/README.md) |
 | [`dunklematerieptxc9`](./dunklematerieptxc9/) | Dunkle Materie | challenge | medium | True | Yes | [Yes](./dunklematerieptxc9/README.md) |
 | [`extractedroom`](./extractedroom/) | Extracted | challenge | medium | True | Yes | [Yes](./extractedroom/README.md) |

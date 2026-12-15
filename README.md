@@ -34,8 +34,8 @@ Repository of Capture The Flag (CTF) challenge artifacts, solver scripts, and te
 ## TryHackMe Rooms Directory (Interactive Difficulty Filter)
 
 - **Filter Criteria**: Strictly `kind: rooms` (1,407 total rooms)
-- **Completed (`khoiduong2913`)**: 457 / 1407 (32.5%)
-- **Local Write-Ups**: 44 rooms
+- **Completed (`khoiduong2913`)**: 458 / 1407 (32.6%)
+- **Local Write-Ups**: 45 rooms
 - **Live Web App**: [https://mynameiskoi.github.io/CTF/](https://mynameiskoi.github.io/CTF/)
 
 Click below to expand rooms by difficulty:
@@ -1361,7 +1361,7 @@ Click below to expand rooms by difficulty:
 | [`mountaineerlinux`](https://tryhackme.com/r/room/mountaineerlinux) | challenge | Mountaineer | hard | No | No |
 | [`k2room`](https://tryhackme.com/r/room/k2room) | challenge | K2 | hard | No | No |
 | [`dx2hellskitchen`](https://tryhackme.com/r/room/dx2hellskitchen) | challenge | DX2: Hell's Kitchen | hard | No | No |
-| [`deadend`](https://tryhackme.com/r/room/deadend) | challenge | Dead End? | hard | No | No |
+| [`deadend`](https://tryhackme.com/r/room/deadend) | challenge | Dead End? | hard | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/deadend/README.md) |
 | [`capturereturns`](https://tryhackme.com/r/room/capturereturns) | challenge | Capture Returns | hard | No | No |
 | [`tryhack3mencryptionchallenge`](https://tryhackme.com/r/room/tryhack3mencryptionchallenge) | challenge | TryHack3M: TriCipher Summit | hard | No | No |
 | [`burg3rbytes`](https://tryhackme.com/r/room/burg3rbytes) | challenge | TryHack3M: Burg3r Bytes | hard | No | No |
