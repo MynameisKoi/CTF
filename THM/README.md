@@ -4,8 +4,8 @@
 
 - **TryHackMe Username**: `khoiduong2913` (`644ac05fbd4b3a0055223e91`)
 - **Total Rooms in Catalog**: `1670`
-- **Completed Rooms**: `467`
-- **Rooms with Local Write-Up**: `42`
+- **Completed Rooms**: `468`
+- **Rooms with Local Write-Up**: `43`
 - **Full Dataset (All 26 Room Parameters + 2 Status Columns)**: [`thm_rooms_khoiduong2913.csv`](./thm_rooms_khoiduong2913.csv)
 
 ## Columns Included in `thm_rooms_khoiduong2913.csv`
@@ -53,6 +53,7 @@
 | [`basicpentestingjt`](./basicpentestingjt/) | Basic Pentesting | challenge | easy | True | Yes | [Yes](./basicpentestingjt/README.md) |
 | [`blockroom`](./blockroom/) | Block | challenge | medium | True | Yes | [Yes](./blockroom/README.md) |
 | [`c2carnage`](./c2carnage/) | Carnage | challenge | medium | True | Yes | [Yes](./c2carnage/README.md) |
+| [`cct2019`](./cct2019/) | CCT2019 | challenge | insane | True | Yes | [Yes](./cct2019/README.md) |
 | [`chrome`](./chrome/) | Chrome | challenge | hard | True | Yes | [Yes](./chrome/README.md) |
 | [`classicpasswd`](./classicpasswd/) | Classic Passwd | challenge | medium | True | Yes | [Yes](./classicpasswd/README.md) |
 | [`compiled`](./compiled/) | Compiled | challenge | easy | True | Yes | [Yes](./compiled/README.md) |

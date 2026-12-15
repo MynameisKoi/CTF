@@ -34,8 +34,8 @@ Repository of Capture The Flag (CTF) challenge artifacts, solver scripts, and te
 ## TryHackMe Rooms Directory (Interactive Difficulty Filter)
 
 - **Filter Criteria**: Strictly `kind: rooms` (1,407 total rooms)
-- **Completed (`khoiduong2913`)**: 455 / 1407 (32.3%)
-- **Local Write-Ups**: 42 rooms
+- **Completed (`khoiduong2913`)**: 456 / 1407 (32.4%)
+- **Local Write-Ups**: 43 rooms
 - **Live Web App**: [https://mynameiskoi.github.io/CTF/](https://mynameiskoi.github.io/CTF/)
 
 Click below to expand rooms by difficulty:
@@ -1444,7 +1444,7 @@ Click below to expand rooms by difficulty:
 | [`osiris`](https://tryhackme.com/r/room/osiris) | challenge | Osiris | insane | No | No |
 | [`inacave`](https://tryhackme.com/r/room/inacave) | challenge | You're in a cave  | insane | No | No |
 | [`theseus`](https://tryhackme.com/r/room/theseus) | challenge | Theseus | insane | No | No |
-| [`cct2019`](https://tryhackme.com/r/room/cct2019) | challenge | CCT2019 | insane | No | No |
+| [`cct2019`](https://tryhackme.com/r/room/cct2019) | challenge | CCT2019 | insane | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/cct2019/README.md) |
 
 </details>
 
