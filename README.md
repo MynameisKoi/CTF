@@ -34,8 +34,8 @@ Repository of Capture The Flag (CTF) challenge artifacts, solver scripts, and te
 ## TryHackMe Rooms Directory (Interactive Difficulty Filter)
 
 - **Filter Criteria**: Strictly `kind: rooms` (1,407 total rooms)
-- **Completed (`khoiduong2913`)**: 456 / 1407 (32.4%)
-- **Local Write-Ups**: 43 rooms
+- **Completed (`khoiduong2913`)**: 457 / 1407 (32.5%)
+- **Local Write-Ups**: 44 rooms
 - **Live Web App**: [https://mynameiskoi.github.io/CTF/](https://mynameiskoi.github.io/CTF/)
 
 Click below to expand rooms by difficulty:
@@ -1316,7 +1316,7 @@ Click below to expand rooms by difficulty:
 | [`rubberstamp`](https://tryhackme.com/r/room/rubberstamp) | challenge | Rubber Stamp | hard | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/rubberstamp/README.md) |
 | [`nginxcve2026123007`](https://tryhackme.com/r/room/nginxcve2026123007) | walkthrough | nginx: CVE-2026-123007 | hard | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/nginxcve2026123007/README.md) |
 | [`attackingenterprisewifi`](https://tryhackme.com/r/room/attackingenterprisewifi) | walkthrough | Attacking Enterprise Wi-Fi | hard | No | No |
-| [`operationreroute`](https://tryhackme.com/r/room/operationreroute) | challenge | Operation Reroute | hard | No | No |
+| [`operationreroute`](https://tryhackme.com/r/room/operationreroute) | challenge | Operation Reroute | hard | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/operationreroute/README.md) |
 | [`deadendpoint`](https://tryhackme.com/r/room/deadendpoint) | challenge | Dead Endpoint | hard | No | No |
 | [`attackingwpa3androgueaccesspoints`](https://tryhackme.com/r/room/attackingwpa3androgueaccesspoints) | walkthrough | Attacking WPA3 and Rogue Access Points | hard | No | No |
 | [`detectingpersistentdllattacks`](https://tryhackme.com/r/room/detectingpersistentdllattacks) | walkthrough | Detecting Persistent DLL Attacks | hard | No | No |
