@@ -34,8 +34,8 @@ Repository of Capture The Flag (CTF) challenge artifacts, solver scripts, and te
 ## TryHackMe Rooms Directory (Interactive Difficulty Filter)
 
 - **Filter Criteria**: Strictly `kind: rooms` (1,407 total rooms)
-- **Completed (`khoiduong2913`)**: 459 / 1407 (32.6%)
-- **Local Write-Ups**: 46 rooms
+- **Completed (`khoiduong2913`)**: 460 / 1407 (32.7%)
+- **Local Write-Ups**: 47 rooms
 - **Live Web App**: [https://mynameiskoi.github.io/CTF/](https://mynameiskoi.github.io/CTF/)
 
 Click below to expand rooms by difficulty:
@@ -1264,7 +1264,7 @@ Click below to expand rooms by difficulty:
 | [`relevant`](https://tryhackme.com/r/room/relevant) | challenge | Relevant | medium | No | No |
 | [`lookingglass`](https://tryhackme.com/r/room/lookingglass) | challenge | Looking Glass | medium | No | No |
 | [`harder`](https://tryhackme.com/r/room/harder) | challenge | harder | medium | No | No |
-| [`recovery`](https://tryhackme.com/r/room/recovery) | challenge | Recovery | medium | No | No |
+| [`recovery`](https://tryhackme.com/r/room/recovery) | challenge | Recovery | medium | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/recovery/README.md) |
 | [`blog`](https://tryhackme.com/r/room/blog) | challenge | Blog | medium | No | No |
 | [`hashingcrypto101`](https://tryhackme.com/r/room/hashingcrypto101) | walkthrough | Hashing - Crypto 101 | medium | Yes | No |
 | [`windows10privesc`](https://tryhackme.com/r/room/windows10privesc) | walkthrough | Windows PrivEsc | medium | No | No |

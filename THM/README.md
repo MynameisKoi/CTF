@@ -4,8 +4,8 @@
 
 - **TryHackMe Username**: `khoiduong2913` (`644ac05fbd4b3a0055223e91`)
 - **Total Rooms in Catalog**: `1670`
-- **Completed Rooms**: `471`
-- **Rooms with Local Write-Up**: `46`
+- **Completed Rooms**: `472`
+- **Rooms with Local Write-Up**: `47`
 - **Full Dataset (All 26 Room Parameters + 2 Status Columns)**: [`thm_rooms_khoiduong2913.csv`](./thm_rooms_khoiduong2913.csv)
 
 ## Columns Included in `thm_rooms_khoiduong2913.csv`
@@ -84,6 +84,7 @@
 | [`osint-aoc2026-ux3m6ejgdy`](./osint-aoc2026-ux3m6ejgdy/) | Open House | walkthrough | easy | True | Yes | [Yes](./osint-aoc2026-ux3m6ejgdy/README.md) |
 | [`picklerick`](./picklerick/) | Pickle Rick | challenge | easy | True | Yes | [Yes](./picklerick/README.md) |
 | [`profilesroom`](./profilesroom/) | Profiles | challenge | medium | True | Yes | [Yes](./profilesroom/README.md) |
+| [`recovery`](./recovery/) | Recovery | challenge | medium | True | Yes | [Yes](./recovery/README.md) |
 | [`revilcorp`](./revilcorp/) | REvil Corp | challenge | medium | True | Yes | [Yes](./revilcorp/README.md) |
 | [`rubberstamp`](./rubberstamp/) | Rubber Stamp | challenge | hard | True | Yes | [Yes](./rubberstamp/README.md) |
 | [`scripting`](./scripting/) | Scripting | challenge | medium | False | Yes | [Yes](./scripting/README.md) |
