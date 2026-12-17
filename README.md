@@ -34,8 +34,8 @@ Repository of Capture The Flag (CTF) challenge artifacts, solver scripts, and te
 ## TryHackMe Rooms Directory (Interactive Difficulty Filter)
 
 - **Filter Criteria**: Strictly `kind: rooms` (1,407 total rooms)
-- **Completed (`khoiduong2913`)**: 458 / 1407 (32.6%)
-- **Local Write-Ups**: 45 rooms
+- **Completed (`khoiduong2913`)**: 459 / 1407 (32.6%)
+- **Local Write-Ups**: 46 rooms
 - **Live Web App**: [https://mynameiskoi.github.io/CTF/](https://mynameiskoi.github.io/CTF/)
 
 Click below to expand rooms by difficulty:
@@ -990,7 +990,7 @@ Click below to expand rooms by difficulty:
 | [`include`](https://tryhackme.com/r/room/include) | challenge | Include | medium | Yes | No |
 | [`dfirtimelineanalysis`](https://tryhackme.com/r/room/dfirtimelineanalysis) | walkthrough | IR Timeline Analysis | medium | No | No |
 | [`prototypepollution`](https://tryhackme.com/r/room/prototypepollution) | walkthrough | Prototype Pollution | medium | Yes | No |
-| [`profilesroom`](https://tryhackme.com/r/room/profilesroom) | challenge | Profiles | medium | No | No |
+| [`profilesroom`](https://tryhackme.com/r/room/profilesroom) | challenge | Profiles | medium | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/profilesroom/README.md) |
 | [`insecuredeserialisation`](https://tryhackme.com/r/room/insecuredeserialisation) | walkthrough | Insecure Deserialisation | medium | Yes | No |
 | [`blizzard`](https://tryhackme.com/r/room/blizzard) | walkthrough | Blizzard | medium | No | No |
 | [`analysingvolatilememory`](https://tryhackme.com/r/room/analysingvolatilememory) | walkthrough | Analysing Volatile Memory | medium | No | No |
