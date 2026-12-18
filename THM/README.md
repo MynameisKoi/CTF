@@ -3,9 +3,9 @@
 ## Summary
 
 - **TryHackMe Username**: `khoiduong2913` (`644ac05fbd4b3a0055223e91`)
-- **Total Rooms in Catalog**: `1673`
-- **Completed Rooms**: `476`
-- **Rooms with Local Write-Up**: `51`
+- **Total Rooms in Catalog**: `1674`
+- **Completed Rooms**: `477`
+- **Rooms with Local Write-Up**: `52`
 - **Full Dataset (All 26 Room Parameters + 2 Status Columns)**: [`thm_rooms_khoiduong2913.csv`](./thm_rooms_khoiduong2913.csv)
 
 ## Columns Included in `thm_rooms_khoiduong2913.csv`
@@ -93,6 +93,7 @@
 | [`rubberstamp`](./rubberstamp/) | Rubber Stamp | challenge | hard | True | Yes | [Yes](./rubberstamp/README.md) |
 | [`scripting`](./scripting/) | Scripting | challenge | medium | False | Yes | [Yes](./scripting/README.md) |
 | [`sq1-the-unwinnable-game-se4d`](./sq1-the-unwinnable-game-se4d/) | SQ1: The Unwinnable Game | challenge | easy | True | Yes | [Yes](./sq1-the-unwinnable-game-se4d/README.md) |
+| [`sqli-aoc2026-doaxahxvpp`](./sqli-aoc2026-doaxahxvpp/) | Let Myself In — SQL Injection | walkthrough | easy | True | Yes | [Yes](./sqli-aoc2026-doaxahxvpp/README.md) |
 | [`thewaitingroom`](./thewaitingroom/) | The Waiting Room | challenge | medium | True | Yes | [Yes](./thewaitingroom/README.md) |
 | [`vectara`](./vectara/) | Vectara | challenge | easy | True | Yes | [Yes](./vectara/README.md) |
 | [`warzoneone`](./warzoneone/) | Warzone 1 | challenge | medium | False | Yes | [Yes](./warzoneone/README.md) |

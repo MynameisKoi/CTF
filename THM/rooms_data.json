@@ -476,7 +476,8 @@
     "promptinjection-aoc2026-t66h53dwa0",
     "reloaded",
     "directorybruteforcing-aoc2026-x8fj2k4rqp",
-    "idor-aoc2026-n8fbmwsa5v"
+    "idor-aoc2026-n8fbmwsa5v",
+    "sqli-aoc2026-doaxahxvpp"
   ],
   "rooms": [
     {
@@ -70490,6 +70491,38 @@
         "IDOR",
         "Broken Access Control",
         "Enumeration"
+      ]
+    },
+    {
+      "_id": "sqli-aoc2026-doaxahxvpp",
+      "code": "sqli-aoc2026-doaxahxvpp",
+      "title": "Let Myself In \u2014 SQL Injection",
+      "description": "Bypass the Bank of Wareville Admin Portal login using a SQL injection tautology and comment payload, retrieve the admin dashboard flag, and review parameterised query remediation.",
+      "type": "walkthrough",
+      "subscriptionTier": "free",
+      "freeToUse": true,
+      "difficulty": "easy",
+      "difficultyLevel": 2,
+      "timeToComplete": 45,
+      "published": "2026-12-18T01:05:27.000Z",
+      "kind": "rooms",
+      "noUsers": 0,
+      "noVotes": 0,
+      "collaborator": [],
+      "contentDropPriority": 0,
+      "flags": {
+        "isAzureContent": false
+      },
+      "imageURL": "",
+      "povTags": [],
+      "skillTags": [],
+      "technologyTags": [],
+      "toolTags": [],
+      "tags": [
+        "Web",
+        "SQL Injection",
+        "Authentication Bypass",
+        "OWASP"
       ]
     }
   ]
