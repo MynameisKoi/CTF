@@ -4,8 +4,8 @@
 
 - **TryHackMe Username**: `khoiduong2913` (`644ac05fbd4b3a0055223e91`)
 - **Total Rooms in Catalog**: `1671`
-- **Completed Rooms**: `473`
-- **Rooms with Local Write-Up**: `48`
+- **Completed Rooms**: `474`
+- **Rooms with Local Write-Up**: `49`
 - **Full Dataset (All 26 Room Parameters + 2 Status Columns)**: [`thm_rooms_khoiduong2913.csv`](./thm_rooms_khoiduong2913.csv)
 
 ## Columns Included in `thm_rooms_khoiduong2913.csv`
@@ -86,6 +86,7 @@
 | [`profilesroom`](./profilesroom/) | Profiles | challenge | medium | True | Yes | [Yes](./profilesroom/README.md) |
 | [`promptinjection-aoc2026-t66h53dwa0`](./promptinjection-aoc2026-t66h53dwa0/) | Say the Magic Words | walkthrough | easy | True | Yes | [Yes](./promptinjection-aoc2026-t66h53dwa0/README.md) |
 | [`recovery`](./recovery/) | Recovery | challenge | medium | True | Yes | [Yes](./recovery/README.md) |
+| [`reloaded`](./reloaded/) | REloaded | challenge | hard | True | Yes | [Yes](./reloaded/README.md) |
 | [`revilcorp`](./revilcorp/) | REvil Corp | challenge | medium | True | Yes | [Yes](./revilcorp/README.md) |
 | [`rubberstamp`](./rubberstamp/) | Rubber Stamp | challenge | hard | True | Yes | [Yes](./rubberstamp/README.md) |
 | [`scripting`](./scripting/) | Scripting | challenge | medium | False | Yes | [Yes](./scripting/README.md) |

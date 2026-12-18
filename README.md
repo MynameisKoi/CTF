@@ -34,8 +34,8 @@ Repository of Capture The Flag (CTF) challenge artifacts, solver scripts, and te
 ## TryHackMe Rooms Directory (Interactive Difficulty Filter)
 
 - **Filter Criteria**: Strictly `kind: rooms` (1,408 total rooms)
-- **Completed (`khoiduong2913`)**: 461 / 1408 (32.7%)
-- **Local Write-Ups**: 48 rooms
+- **Completed (`khoiduong2913`)**: 462 / 1408 (32.8%)
+- **Local Write-Ups**: 49 rooms
 - **Live Web App**: [https://mynameiskoi.github.io/CTF/](https://mynameiskoi.github.io/CTF/)
 
 Click below to expand rooms by difficulty:
@@ -1396,7 +1396,7 @@ Click below to expand rooms by difficulty:
 | [`m4tr1xexitdenied`](https://tryhackme.com/r/room/m4tr1xexitdenied) | challenge | M4tr1x: Exit Denied | hard | No | No |
 | [`adana`](https://tryhackme.com/r/room/adana) | challenge | Different CTF | hard | No | No |
 | [`enterprise`](https://tryhackme.com/r/room/enterprise) | challenge | Enterprise | hard | No | No |
-| [`reloaded`](https://tryhackme.com/r/room/reloaded) | challenge | REloaded | hard | No | No |
+| [`reloaded`](https://tryhackme.com/r/room/reloaded) | challenge | REloaded | hard | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/reloaded/README.md) |
 | [`enterprize`](https://tryhackme.com/r/room/enterprize) | challenge | EnterPrize | hard | No | No |
 | [`envizon`](https://tryhackme.com/r/room/envizon) | challenge | envizon | hard | No | No |
 | [`yearoftheowl`](https://tryhackme.com/r/room/yearoftheowl) | challenge | Year of the Owl | hard | No | No |
