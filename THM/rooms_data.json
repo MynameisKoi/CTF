@@ -474,7 +474,8 @@
     "profilesroom",
     "recovery",
     "promptinjection-aoc2026-t66h53dwa0",
-    "reloaded"
+    "reloaded",
+    "directorybruteforcing-aoc2026-x8fj2k4rqp"
   ],
   "rooms": [
     {
@@ -70424,6 +70425,38 @@
         "Prompt Injection",
         "LLM",
         "Advent of Cyber"
+      ]
+    },
+    {
+      "_id": "directorybruteforcing-aoc2026-x8fj2k4rqp",
+      "code": "directorybruteforcing-aoc2026-x8fj2k4rqp",
+      "title": "Behind Every Door \u2014 Directory Brute-forcing with Gobuster",
+      "description": "Learn directory brute-forcing with Gobuster to find a hidden admin panel and a leaked config.env on The Wareville Gazette.",
+      "type": "walkthrough",
+      "subscriptionTier": "free",
+      "freeToUse": true,
+      "difficulty": "easy",
+      "difficultyLevel": 2,
+      "timeToComplete": 45,
+      "published": "2026-12-18T01:04:46.000Z",
+      "kind": "rooms",
+      "noUsers": 0,
+      "noVotes": 0,
+      "collaborator": [],
+      "contentDropPriority": 0,
+      "flags": {
+        "isAzureContent": false
+      },
+      "imageURL": "",
+      "povTags": [],
+      "skillTags": [],
+      "technologyTags": [],
+      "toolTags": [],
+      "tags": [
+        "Web",
+        "Gobuster",
+        "Directory Brute-forcing",
+        "Enumeration"
       ]
     }
   ]

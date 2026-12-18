@@ -33,18 +33,19 @@ Repository of Capture The Flag (CTF) challenge artifacts, solver scripts, and te
 
 ## TryHackMe Rooms Directory (Interactive Difficulty Filter)
 
-- **Filter Criteria**: Strictly `kind: rooms` (1,408 total rooms)
-- **Completed (`khoiduong2913`)**: 462 / 1408 (32.8%)
-- **Local Write-Ups**: 49 rooms
+- **Filter Criteria**: Strictly `kind: rooms` (1,409 total rooms)
+- **Completed (`khoiduong2913`)**: 463 / 1409 (32.9%)
+- **Local Write-Ups**: 50 rooms
 - **Live Web App**: [https://mynameiskoi.github.io/CTF/](https://mynameiskoi.github.io/CTF/)
 
 Click below to expand rooms by difficulty:
 
 <details>
-<summary><b>🟢 Easy Rooms (634 rooms)</b> — Click to expand / collapse</summary>
+<summary><b>🟢 Easy Rooms (635 rooms)</b> — Click to expand / collapse</summary>
 
 | Code | Type | Title | Difficulty | Did I Complete the Room? | Do I Have the Writeup? |
 | :--- | :--- | :--- | :--- | :---: | :---: |
+| [`directorybruteforcing-aoc2026-x8fj2k4rqp`](https://tryhackme.com/r/room/directorybruteforcing-aoc2026-x8fj2k4rqp) | walkthrough | Behind Every Door — Directory Brute-forcing with Gobuster | easy | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/directorybruteforcing-aoc2026-x8fj2k4rqp/README.md) |
 | [`promptinjection-aoc2026-t66h53dwa0`](https://tryhackme.com/r/room/promptinjection-aoc2026-t66h53dwa0) | walkthrough | Say the Magic Words | easy | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/promptinjection-aoc2026-t66h53dwa0/README.md) |
 | [`sq1-the-unwinnable-game-se4d`](https://tryhackme.com/r/room/sq1-the-unwinnable-game-se4d) | challenge | SQ1: The Unwinnable Game | easy | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/sq1-the-unwinnable-game-se4d/README.md) |
 | [`osint-aoc2026-ux3m6ejgdy`](https://tryhackme.com/r/room/osint-aoc2026-ux3m6ejgdy) | walkthrough | Open House | easy | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/osint-aoc2026-ux3m6ejgdy/README.md) |

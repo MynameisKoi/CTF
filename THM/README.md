@@ -3,9 +3,9 @@
 ## Summary
 
 - **TryHackMe Username**: `khoiduong2913` (`644ac05fbd4b3a0055223e91`)
-- **Total Rooms in Catalog**: `1671`
-- **Completed Rooms**: `474`
-- **Rooms with Local Write-Up**: `49`
+- **Total Rooms in Catalog**: `1672`
+- **Completed Rooms**: `475`
+- **Rooms with Local Write-Up**: `50`
 - **Full Dataset (All 26 Room Parameters + 2 Status Columns)**: [`thm_rooms_khoiduong2913.csv`](./thm_rooms_khoiduong2913.csv)
 
 ## Columns Included in `thm_rooms_khoiduong2913.csv`
@@ -59,6 +59,7 @@
 | [`compiled`](./compiled/) | Compiled | challenge | easy | True | Yes | [Yes](./compiled/README.md) |
 | [`containment`](./containment/) | ContAInment | challenge | medium | True | Yes | [Yes](./containment/README.md) |
 | [`deadend`](./deadend/) | Dead End? | challenge | hard | False | Yes | [Yes](./deadend/README.md) |
+| [`directorybruteforcing-aoc2026-x8fj2k4rqp`](./directorybruteforcing-aoc2026-x8fj2k4rqp/) | Behind Every Door — Directory Brute-forcing with Gobuster | walkthrough | easy | True | Yes | [Yes](./directorybruteforcing-aoc2026-x8fj2k4rqp/README.md) |
 | [`directorydfirroom`](./directorydfirroom/) | Directory | challenge | hard | True | Yes | [Yes](./directorydfirroom/README.md) |
 | [`dunklematerieptxc9`](./dunklematerieptxc9/) | Dunkle Materie | challenge | medium | True | Yes | [Yes](./dunklematerieptxc9/README.md) |
 | [`extractedroom`](./extractedroom/) | Extracted | challenge | medium | True | Yes | [Yes](./extractedroom/README.md) |
