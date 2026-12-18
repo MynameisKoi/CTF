@@ -3,9 +3,9 @@
 ## Summary
 
 - **TryHackMe Username**: `khoiduong2913` (`644ac05fbd4b3a0055223e91`)
-- **Total Rooms in Catalog**: `1672`
-- **Completed Rooms**: `475`
-- **Rooms with Local Write-Up**: `50`
+- **Total Rooms in Catalog**: `1673`
+- **Completed Rooms**: `476`
+- **Rooms with Local Write-Up**: `51`
 - **Full Dataset (All 26 Room Parameters + 2 Status Columns)**: [`thm_rooms_khoiduong2913.csv`](./thm_rooms_khoiduong2913.csv)
 
 ## Columns Included in `thm_rooms_khoiduong2913.csv`
@@ -77,6 +77,7 @@
 | [`hh-theconciergeknows-2d7eb4d9`](./hh-theconciergeknows-2d7eb4d9/) | The Concierge Knows Too Much | challenge | easy | True | Yes | [Yes](./hh-theconciergeknows-2d7eb4d9/README.md) |
 | [`hh-thehollowshell-ddb582ac`](./hh-thehollowshell-ddb582ac/) | The Hollow Shell | challenge | medium | True | Yes | [Yes](./hh-thehollowshell-ddb582ac/README.md) |
 | [`hh-towelonthesunbed-61271709`](./hh-towelonthesunbed-61271709/) | Towel on the Sunbed | challenge | medium | True | Yes | [Yes](./hh-towelonthesunbed-61271709/README.md) |
+| [`idor-aoc2026-n8fbmwsa5v`](./idor-aoc2026-n8fbmwsa5v/) | Next Door Neighbour — IDOR | walkthrough | easy | True | Yes | [Yes](./idor-aoc2026-n8fbmwsa5v/README.md) |
 | [`investigatingwindows`](./investigatingwindows/) | Investigating Windows | challenge | easy | True | Yes | [Yes](./investigatingwindows/README.md) |
 | [`mayhemroom`](./mayhemroom/) | Mayhem | challenge | medium | True | Yes | [Yes](./mayhemroom/README.md) |
 | [`mrphisher`](./mrphisher/) | Mr. Phisher | challenge | easy | False | Yes | [Yes](./mrphisher/README.md) |

@@ -475,7 +475,8 @@
     "recovery",
     "promptinjection-aoc2026-t66h53dwa0",
     "reloaded",
-    "directorybruteforcing-aoc2026-x8fj2k4rqp"
+    "directorybruteforcing-aoc2026-x8fj2k4rqp",
+    "idor-aoc2026-n8fbmwsa5v"
   ],
   "rooms": [
     {
@@ -70456,6 +70457,38 @@
         "Web",
         "Gobuster",
         "Directory Brute-forcing",
+        "Enumeration"
+      ]
+    },
+    {
+      "_id": "idor-aoc2026-n8fbmwsa5v",
+      "code": "idor-aoc2026-n8fbmwsa5v",
+      "title": "Next Door Neighbour \u2014 IDOR",
+      "description": "Gazette subscriber portal trusts the user_id parameter with no authorisation check \u2014 log in as McSkidy (54) and read the head of security's account (1) by changing one number.",
+      "type": "walkthrough",
+      "subscriptionTier": "free",
+      "freeToUse": true,
+      "difficulty": "easy",
+      "difficultyLevel": 2,
+      "timeToComplete": 45,
+      "published": "2026-12-18T01:05:06.000Z",
+      "kind": "rooms",
+      "noUsers": 0,
+      "noVotes": 0,
+      "collaborator": [],
+      "contentDropPriority": 0,
+      "flags": {
+        "isAzureContent": false
+      },
+      "imageURL": "",
+      "povTags": [],
+      "skillTags": [],
+      "technologyTags": [],
+      "toolTags": [],
+      "tags": [
+        "Web",
+        "IDOR",
+        "Broken Access Control",
         "Enumeration"
       ]
     }
