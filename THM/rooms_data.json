@@ -472,7 +472,8 @@
     "operationreroute",
     "deadend",
     "profilesroom",
-    "recovery"
+    "recovery",
+    "promptinjection-aoc2026-t66h53dwa0"
   ],
   "rooms": [
     {
@@ -70390,6 +70391,38 @@
         "ASP.NET",
         "ViewState",
         "ESC1"
+      ]
+    },
+    {
+      "_id": "promptinjection-aoc2026-t66h53dwa0",
+      "code": "promptinjection-aoc2026-t66h53dwa0",
+      "title": "Say the Magic Words",
+      "description": "AoC 2026 Day 11: direct prompt injection against WarevilleBot to leak the private calendar entry flag.",
+      "type": "walkthrough",
+      "subscriptionTier": "free",
+      "freeToUse": true,
+      "difficulty": "easy",
+      "difficultyLevel": 2,
+      "timeToComplete": 45,
+      "published": "2026-12-18T01:00:41.000Z",
+      "kind": "rooms",
+      "noUsers": 0,
+      "noVotes": 0,
+      "collaborator": [],
+      "contentDropPriority": 0,
+      "flags": {
+        "isAzureContent": false
+      },
+      "imageURL": "",
+      "povTags": [],
+      "skillTags": [],
+      "technologyTags": [],
+      "toolTags": [],
+      "tags": [
+        "AI Security",
+        "Prompt Injection",
+        "LLM",
+        "Advent of Cyber"
       ]
     }
   ]
