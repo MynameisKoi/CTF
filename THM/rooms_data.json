@@ -477,7 +477,8 @@
     "reloaded",
     "directorybruteforcing-aoc2026-x8fj2k4rqp",
     "idor-aoc2026-n8fbmwsa5v",
-    "sqli-aoc2026-doaxahxvpp"
+    "sqli-aoc2026-doaxahxvpp",
+    "malwareawareness-aoc2026-593d0b1e31"
   ],
   "rooms": [
     {
@@ -70523,6 +70524,35 @@
         "SQL Injection",
         "Authentication Bypass",
         "OWASP"
+      ]
+    },
+    {
+      "_id": "malwareawareness-aoc2026-593d0b1e31",
+      "code": "malwareawareness-aoc2026-593d0b1e31",
+      "title": "Malware Awareness - Advent of Cyber 2026 - Day 14",
+      "description": "TryHackMe Malware Awareness - Advent of Cyber 2026 - Day 14 write-up.",
+      "type": "challenge",
+      "subscriptionTier": "free",
+      "freeToUse": true,
+      "difficulty": "easy",
+      "difficultyLevel": 2,
+      "timeToComplete": 45,
+      "published": "2026-12-21T08:00:16.000Z",
+      "kind": "rooms",
+      "noUsers": 0,
+      "noVotes": 0,
+      "collaborator": [],
+      "contentDropPriority": 0,
+      "flags": {
+        "isAzureContent": false
+      },
+      "imageURL": "",
+      "povTags": [],
+      "skillTags": [],
+      "technologyTags": [],
+      "toolTags": [],
+      "tags": [
+        "CTF"
       ]
     }
   ]
