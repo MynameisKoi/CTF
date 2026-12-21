@@ -33,18 +33,19 @@ Repository of Capture The Flag (CTF) challenge artifacts, solver scripts, and te
 
 ## TryHackMe Rooms Directory (Interactive Difficulty Filter)
 
-- **Filter Criteria**: Strictly `kind: rooms` (1,411 total rooms)
-- **Completed (`khoiduong2913`)**: 465 / 1411 (33.0%)
-- **Local Write-Ups**: 52 rooms
+- **Filter Criteria**: Strictly `kind: rooms` (1,412 total rooms)
+- **Completed (`khoiduong2913`)**: 466 / 1412 (33.0%)
+- **Local Write-Ups**: 53 rooms
 - **Live Web App**: [https://mynameiskoi.github.io/CTF/](https://mynameiskoi.github.io/CTF/)
 
 Click below to expand rooms by difficulty:
 
 <details>
-<summary><b>🟢 Easy Rooms (637 rooms)</b> — Click to expand / collapse</summary>
+<summary><b>🟢 Easy Rooms (638 rooms)</b> — Click to expand / collapse</summary>
 
 | Code | Type | Title | Difficulty | Did I Complete the Room? | Do I Have the Writeup? |
 | :--- | :--- | :--- | :--- | :---: | :---: |
+| [`malwareawareness-aoc2026-593d0b1e31`](https://tryhackme.com/r/room/malwareawareness-aoc2026-593d0b1e31) | challenge | Malware Awareness - Advent of Cyber 2026 - Day 14 | easy | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/malwareawareness-aoc2026-593d0b1e31/README.md) |
 | [`sqli-aoc2026-doaxahxvpp`](https://tryhackme.com/r/room/sqli-aoc2026-doaxahxvpp) | walkthrough | Let Myself In — SQL Injection | easy | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/sqli-aoc2026-doaxahxvpp/README.md) |
 | [`idor-aoc2026-n8fbmwsa5v`](https://tryhackme.com/r/room/idor-aoc2026-n8fbmwsa5v) | walkthrough | Next Door Neighbour — IDOR | easy | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/idor-aoc2026-n8fbmwsa5v/README.md) |
 | [`directorybruteforcing-aoc2026-x8fj2k4rqp`](https://tryhackme.com/r/room/directorybruteforcing-aoc2026-x8fj2k4rqp) | walkthrough | Behind Every Door — Directory Brute-forcing with Gobuster | easy | Yes | [Yes](https://github.com/MynameisKoi/CTF/blob/main/THM/directorybruteforcing-aoc2026-x8fj2k4rqp/README.md) |

@@ -3,9 +3,9 @@
 ## Summary
 
 - **TryHackMe Username**: `khoiduong2913` (`644ac05fbd4b3a0055223e91`)
-- **Total Rooms in Catalog**: `1674`
-- **Completed Rooms**: `477`
-- **Rooms with Local Write-Up**: `52`
+- **Total Rooms in Catalog**: `1675`
+- **Completed Rooms**: `478`
+- **Rooms with Local Write-Up**: `53`
 - **Full Dataset (All 26 Room Parameters + 2 Status Columns)**: [`thm_rooms_khoiduong2913.csv`](./thm_rooms_khoiduong2913.csv)
 
 ## Columns Included in `thm_rooms_khoiduong2913.csv`
@@ -79,6 +79,7 @@
 | [`hh-towelonthesunbed-61271709`](./hh-towelonthesunbed-61271709/) | Towel on the Sunbed | challenge | medium | True | Yes | [Yes](./hh-towelonthesunbed-61271709/README.md) |
 | [`idor-aoc2026-n8fbmwsa5v`](./idor-aoc2026-n8fbmwsa5v/) | Next Door Neighbour — IDOR | walkthrough | easy | True | Yes | [Yes](./idor-aoc2026-n8fbmwsa5v/README.md) |
 | [`investigatingwindows`](./investigatingwindows/) | Investigating Windows | challenge | easy | True | Yes | [Yes](./investigatingwindows/README.md) |
+| [`malwareawareness-aoc2026-593d0b1e31`](./malwareawareness-aoc2026-593d0b1e31/) | Malware Awareness - Advent of Cyber 2026 - Day 14 | challenge | easy | True | Yes | [Yes](./malwareawareness-aoc2026-593d0b1e31/README.md) |
 | [`mayhemroom`](./mayhemroom/) | Mayhem | challenge | medium | True | Yes | [Yes](./mayhemroom/README.md) |
 | [`mrphisher`](./mrphisher/) | Mr. Phisher | challenge | easy | False | Yes | [Yes](./mrphisher/README.md) |
 | [`nginxcve2026123007`](./nginxcve2026123007/) | nginx: CVE-2026-123007 | walkthrough | hard | False | Yes | [Yes](./nginxcve2026123007/README.md) |
