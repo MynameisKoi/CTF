@@ -478,7 +478,8 @@
     "directorybruteforcing-aoc2026-x8fj2k4rqp",
     "idor-aoc2026-n8fbmwsa5v",
     "sqli-aoc2026-doaxahxvpp",
-    "malwareawareness-aoc2026-593d0b1e31"
+    "malwareawareness-aoc2026-593d0b1e31",
+    "loganalysis-aoc2026-84rlodr7fx"
   ],
   "rooms": [
     {
@@ -70553,6 +70554,38 @@
       "toolTags": [],
       "tags": [
         "CTF"
+      ]
+    },
+    {
+      "_id": "loganalysis-aoc2026-84rlodr7fx",
+      "code": "loganalysis-aoc2026-84rlodr7fx",
+      "title": "Footprints in the Snow \u2014 SSH Log Analysis",
+      "description": "Trace an SSH brute-force attack through rotated Linux authentication logs: find the source IP, the targeted accounts, and the moment the password was cracked.",
+      "type": "walkthrough",
+      "subscriptionTier": "free",
+      "freeToUse": true,
+      "difficulty": "easy",
+      "difficultyLevel": 2,
+      "timeToComplete": 45,
+      "published": "2026-12-24T00:35:22.000Z",
+      "kind": "rooms",
+      "noUsers": 0,
+      "noVotes": 0,
+      "collaborator": [],
+      "contentDropPriority": 0,
+      "flags": {
+        "isAzureContent": false
+      },
+      "imageURL": "",
+      "povTags": [],
+      "skillTags": [],
+      "technologyTags": [],
+      "toolTags": [],
+      "tags": [
+        "Log Analysis",
+        "SSH",
+        "Brute Force",
+        "Blue Team"
       ]
     }
   ]
